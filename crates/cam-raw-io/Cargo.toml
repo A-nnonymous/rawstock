@@ -1,0 +1,20 @@
+[package]
+name = "cam-raw-io"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+cam-colorimetry.workspace = true
+cam-core.workspace = true
+half.workspace = true
+jpeg-rusturbo.workspace = true
+miniz_oxide.workspace = true
+ultrahdr-rs.workspace = true
+rayon.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+cam-fixtures.workspace = true
+serde_json.workspace = true

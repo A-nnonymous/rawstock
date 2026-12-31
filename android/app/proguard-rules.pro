@@ -1,0 +1,2 @@
+-keep class dev.rawstock.cam.NativeBridge { *; }
+-dontwarn kotlin.**

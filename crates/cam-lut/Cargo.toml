@@ -1,0 +1,15 @@
+[package]
+name = "cam-lut"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+cam-colorimetry.workspace = true
+cam-core.workspace = true
+half.workspace = true
+rayon.workspace = true
+sha2.workspace = true
+
+[dev-dependencies]
+cam-fixtures.workspace = true

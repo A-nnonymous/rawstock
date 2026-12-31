@@ -1,0 +1,27 @@
+[package]
+name = "cam-gpu"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+cam-colorimetry.workspace = true
+cam-core.workspace = true
+cam-color.workspace = true
+cam-lut.workspace = true
+wgpu.workspace = true
+wgpu-hal.workspace = true
+pollster.workspace = true
+bytemuck.workspace = true
+half.workspace = true
+naga.workspace = true
+log.workspace = true
+rayon.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+cam-fixtures.workspace = true
+cam-raw-io.workspace = true
+jpeg-rusturbo.workspace = true
+ultrahdr-rs.workspace = true
+naga = { version = "31.0", features = ["wgsl-in", "spv-out"] }

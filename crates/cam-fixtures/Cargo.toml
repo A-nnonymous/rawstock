@@ -1,0 +1,8 @@
+[package]
+name = "cam-fixtures"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+cam-core.workspace = true

@@ -1,0 +1,13 @@
+[package]
+name = "cam-colorimetry"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rock-solid, zero-unsafe single source of truth for colorimetry, primaries, whitepoints, CAT, transfer functions, monotone splines, DRTs, gamut mapping, Lab/dE2000, and container color specs."
+
+[features]
+default = []
+serde = ["dep:serde"]
+
+[dependencies]
+serde = { workspace = true, optional = true }

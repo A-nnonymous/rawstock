@@ -1,0 +1,60 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/cam-colorimetry",
+    "crates/cam-core",
+    "crates/cam-fixtures",
+    "crates/cam-raw-io",
+    "crates/cam-color",
+    "crates/cam-lut",
+    "crates/cam-gpu",
+    "crates/cam-npu",
+    "crates/cam-android-jni",
+    "crates/cam-cli",
+    "crates/cam-desktop",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0 OR MIT"
+
+[workspace.dependencies]
+cam-colorimetry = { path = "crates/cam-colorimetry" }
+cam-core = { path = "crates/cam-core" }
+cam-fixtures = { path = "crates/cam-fixtures" }
+cam-raw-io = { path = "crates/cam-raw-io" }
+cam-color = { path = "crates/cam-color" }
+cam-lut = { path = "crates/cam-lut" }
+cam-gpu = { path = "crates/cam-gpu" }
+cam-npu = { path = "crates/cam-npu" }
+
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+bytemuck = { version = "1.21", features = ["derive"] }
+half = { version = "2.4", features = ["bytemuck"] }
+miniz_oxide = { version = "0.8", default-features = false, features = ["with-alloc"] }
+sha2 = "0.10"
+jpeg-rusturbo = "0.9"
+ultrahdr-rs = "0.3"
+wgpu = { version = "31.0", default-features = false, features = ["std", "wgsl", "vulkan", "metal"] }
+wgpu-hal = { version = "31.0.1", default-features = false }
+pollster = "0.4"
+naga = { version = "31.0", features = ["wgsl-in"] }
+rayon = "1.10"
+log = "0.4"
+jni = "0.21"
+android_logger = "0.14"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "unwind"
+strip = "symbols"
+
+[patch.crates-io]
+wgpu-hal = { path = "third_party/wgpu-hal-31.0.1" }
+naga = { path = "third_party/naga-31.0.1" }
+jpeg-rusturbo = { path = "third_party/jpeg-rusturbo-0.9.2" }

@@ -1,0 +1,21 @@
+[package]
+name = "cam-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Clean-room desktop film profile bakers (Lightroom Classic DCP/XMP, Capture One ICC v2/costyle) and 102MP scene-linear TIFF halation/grain engine"
+
+[dependencies]
+cam-colorimetry.workspace = true
+cam-core.workspace = true
+cam-lut.workspace = true
+cam-color.workspace = true
+miniz_oxide.workspace = true
+rayon.workspace = true
+sha2.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[[bin]]
+name = "rawstock-desktop"
+path = "src/bin/rawstock_desktop.rs"

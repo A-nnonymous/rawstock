@@ -1,0 +1,68 @@
+Rawstock
+Copyright (c) 2026 Rawstock contributors
+
+This software is dual-licensed under the Apache License, Version 2.0
+(LICENSE-APACHE) or the MIT License (LICENSE-MIT), at your option.
+
+-------------------------------------------------------------------------------
+1. Vendored Third-Party Crates (`third_party/`)
+-------------------------------------------------------------------------------
+
+- `third_party/wgpu-hal-31.0.1`
+  Source: https://github.com/gfx-rs/wgpu
+  License: MIT OR Apache-2.0
+  Copyright (c) 2026 The gfx-rs developers
+  See `third_party/wgpu-hal-31.0.1/LICENSE.APACHE` and `LICENSE.MIT`.
+
+- `third_party/naga-31.0.1`
+  Source: https://github.com/gfx-rs/wgpu
+  License: MIT OR Apache-2.0
+  Copyright (c) 2026 The gfx-rs developers
+  See `third_party/naga-31.0.1/LICENSE.APACHE` and `LICENSE.MIT`.
+
+- `third_party/jpeg-rusturbo-0.9.2`
+  License: MIT OR Apache-2.0
+  Copyright (c) 2026 Naoto Morishima
+  See `third_party/jpeg-rusturbo-0.9.2/LICENSE-APACHE`, `LICENSE-MIT`, and
+  `NOTICE.md` (upstream libjpeg-turbo 3-clause BSD and IJG notices).
+
+-------------------------------------------------------------------------------
+2. Desktop Camera ColorMatrix2 Reference Data Disclosure
+-------------------------------------------------------------------------------
+
+`crates/cam-desktop/src/camera.rs` contains 45 integer D65 `ColorMatrix2`
+calibration constants (5 camera profiles x 9 integers, scaled by `1e-4`)
+derived from public LibRaw `adobe_coeff` reference tables (LibRaw is
+distributed under LGPL-2.1 or CDDL-1.0). Callers who require independent
+or custom sensor calibration matrices can replace these constants without
+modifying source tables via `CameraSpec::override_color_matrix` /
+`CameraSpec::from_dcp_file` in Rust or `--from-dcp <FILE.dcp>`,
+`--camera-model <STR>`, and `--override-color-matrix c0,...,c8` in
+`rawstock-desktop`.
+
+-------------------------------------------------------------------------------
+3. Clean-Room Spectral Film Assets
+-------------------------------------------------------------------------------
+
+Rawstock bundles zero third-party proprietary LUT tables. All 14 physical
+spectral film stocks are generated deterministically from first-principles
+81-band CIE 1931 2-deg / D65 colorimetry (ISO 11664-1 / ISO 11664-2),
+Beer-Lambert CMY dye absorption, Richards Hurter-Driffield curves, and
+row-sum-1.0 DIR coupler matrices implemented in `crates/cam-lut`.
+
+-------------------------------------------------------------------------------
+4. Trademark & Non-Affiliation Notice
+-------------------------------------------------------------------------------
+
+Product and camera model names such as `Fujifilm GFX 100 II`, `GFX 100S II`,
+`GFX 100RF`, `GFX 100S`, `Nikon D5300`, `Adobe Lightroom Classic`,
+`Camera Raw`, `DNG`, and `Capture One` are trademarks or registered trademarks
+of their respective owners. They are used solely in a nominative, descriptive
+manner for file format and EXIF/profile interoperability. Generic ISO-indexed
+preset labels such as `Portrait 160`, `Portrait 400`, and `Portrait 800`
+describe photographic emulsion speed and application category only and refer to
+no third-party brand or product. Rawstock is an independent open-source project
+and is not affiliated with, sponsored by, or endorsed by any camera, film, or
+software manufacturer.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

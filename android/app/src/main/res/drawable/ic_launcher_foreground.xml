@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle shutter button cap -->
+    <path
+        android:fillColor="#FFF5B942"
+        android:pathData="M35,30.5H40A2,2 0,0 1,42 32.5V33A2,2 0,0 1,40 35H35A2,2 0,0 1,33 33V32.5A2,2 0,0 1,35 30.5Z" />
+    <!-- Minimalist rangefinder body (inside 66dp safe circle) -->
+    <path
+        android:fillColor="#FFECEFF3"
+        android:pathData="M31,34H77A6,6 0,0 1,83 40V68A6,6 0,0 1,77 74H31A6,6 0,0 1,25 68V40A6,6 0,0 1,31 34Z" />
+    <!-- Top dark deck band -->
+    <path
+        android:fillColor="#FF1D2027"
+        android:pathData="M31,34H77A6,6 0,0 1,83 40V44.5H25V40A6,6 0,0 1,31 34Z" />
+    <!-- Rangefinder optical window -->
+    <path
+        android:fillColor="#E0ECEFF3"
+        android:pathData="M66.6,36.8H74.9A1.6,1.6 0,0 1,76.5 38.4V39.6A1.6,1.6 0,0 1,74.9 41.2H66.6A1.6,1.6 0,0 1,65 39.6V38.4A1.6,1.6 0,0 1,66.6 36.8Z" />
+    <!-- Signature amber dot -->
+    <path
+        android:fillColor="#FFF5B942"
+        android:pathData="M33.5,37.3A1.9,1.9 0,1 0,33.5 41.1A1.9,1.9 0,1 0,33.5 37.3Z" />
+    <!-- Main lens barrel -->
+    <path
+        android:fillColor="#FF17191F"
+        android:pathData="M54,42.8A15.2,15.2 0,1 0,54 73.2A15.2,15.2 0,1 0,54 42.8Z" />
+    <!-- Silver aperture rim -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="2.1"
+        android:strokeColor="#FFE4E8EE"
+        android:pathData="M54,45.1A12.9,12.9 0,1 0,54 70.9A12.9,12.9 0,1 0,54 45.1Z" />
+    <!-- Optical glass element -->
+    <path android:pathData="M54,47.8A10.2,10.2 0,1 0,54 68.2A10.2,10.2 0,1 0,54 47.8Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="51.5"
+                android:centerY="54.8"
+                android:gradientRadius="12.6"
+                android:startColor="#FF364152"
+                android:centerColor="#FF161920"
+                android:endColor="#FF0B0C10" />
+        </aapt:attr>
+    </path>
+    <!-- Inner subtle ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="1.2"
+        android:strokeColor="#48F5F7FA"
+        android:pathData="M54,52.5A5.5,5.5 0,1 0,54 63.5A5.5,5.5 0,1 0,54 52.5Z" />
+    <!-- Specular glint -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="1.7"
+        android:strokeLineCap="round"
+        android:strokeColor="#A6FFFFFF"
+        android:pathData="M47.8,52.8A8,8 0,0 1,56.5 50.2" />
+    <path
+        android:fillColor="#80FFFFFF"
+        android:pathData="M49.5,53.9A1.2,1.2 0,1 0,49.5 56.3A1.2,1.2 0,1 0,49.5 53.9Z" />
+</vector>

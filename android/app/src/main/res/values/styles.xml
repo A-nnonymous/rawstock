@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Rawstock" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:colorBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+
+    <style name="Theme.Rawstock.Dialog" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#FFF5B942</item>
+        <item name="android:colorBackground">#FF17191F</item>
+        <item name="android:colorBackgroundFloating">#FF17191F</item>
+        <item name="android:textColorPrimary">#FFECEFF3</item>
+        <item name="android:textColorSecondary">#CCAEB4BE</item>
+        <item name="android:textColorAlertDialogListItem">#FFECEFF3</item>
+    </style>
+</resources>
